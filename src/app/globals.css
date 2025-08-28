@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@font-face {
+   font-family: Vzir;
+   src: url(../../public//fonts/Vazir.ttf);
+}
+
+root,
+html,
+body {
+   direction: rtl;
+   font-family: Vazir;
+}
+
+
